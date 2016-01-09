@@ -1,5 +1,6 @@
 procedura per lavorare con github via ssh senza l'utilizzo del tuo username e password
-aprire il terminale e assicurarsi di essere nella home
+aprire il terminale e assicurarsi di essere nella home:
+
 1-   $ssh -v 
 	l'output deve essere simile a OpenSSH_5.6p1, OpenSSL 0.9.8r 8 Feb 2011
 	usage: ssh [-1246AaCfgKkMNnqsTtVvXxYy] [-b bind_address] [-c cipher_spec]
