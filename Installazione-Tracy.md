@@ -1,4 +1,4 @@
-1.Scaricare Tracy cliccando "download Zip" dal seguente link: [https://github.com/dontpanic-swe/tracy](https://github.com/dontpanic-swe/tracy) 
+1.Scaricare Tracy cliccando **"download Zip"** dal seguente link: [https://github.com/dontpanic-swe/tracy](https://github.com/dontpanic-swe/tracy) 
 
 2.Estrarre **"Tracy-master.zip"** in una cartella.  
 
@@ -10,9 +10,9 @@
 
 6.Spostarsi nella cartella **"tracy"** copiata prima e creare la cartella **"assets"**.
 
-7.Spostarsi nella cartella **"protected"** e creare la cartella "runtime".
+7.Spostarsi nella cartella **"protected"** e creare la cartella **"runtime"**.
 
-(7a. Su Windows assicurarsi di aver aggiunto alla variabile ambiente "Path" il percorso dell'eseguibile di php-> php.exe)
+(7a. Su Windows assicurarsi di aver aggiunto alla variabile d'ambiente "Path" il percorso dell'eseguibile di php-> php.exe)
 
 8.Assicurarsi che l'utente **"root@localhost"** abbia una password , se si é possibile procedere in due modi:  
 -modificare la password in "admin";  
@@ -22,4 +22,4 @@
  
 10.Se la pagina di login non viene mostrata e compaiono errori contatta **black2279**.
 
-I presenti passaggi sono stati provati su piattaforma **Windows** con **Php 5.6.5**. Se la procedura viene eseguita su altre piattaforme procedere per analogie.
+I presenti passaggi sono stati provati su piattaforma **Windows** con versione >= **Php 5.3.5**. Se la procedura viene eseguita su altre piattaforme procedere per analogie.
