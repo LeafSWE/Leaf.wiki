@@ -1,4 +1,4 @@
-Questa guida descrivere la procedura da seguire per poter utilizzare il paccheto Latex creato da Marco.
+Questa guida descrive la procedura da seguire per poter utilizzare il paccheto Latex creato da Marco.
 Al giorno 13/01/16, si sconsiglia di utilizzare Mikitex poiché sembra creare problemi per il pacchetto Latexmk.
 
 **Windows + TexLive** <br />
