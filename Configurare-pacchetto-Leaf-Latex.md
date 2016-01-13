@@ -15,7 +15,8 @@ Questa guida descrive la procedura da seguire per poter utilizzare il paccheto L
 5. Avete finito e potete usare il pacchetto come un qualsiasi pacchetto di Latex <br />
 
 **Ubuntu 14.04 + TexLive** <br />
-1. Aprire il terminale e dare il comando: **sudo gedit /usr/share/texlive/texmf-dist/web2c/texmf.cnf** <br />
+1. Aprire il terminale e dare il comando:
+<br />    **sudo gedit /usr/share/texlive/texmf-dist/web2c/texmf.cnf** <br />
 2. Cercare la stringa TEXMFHOME = ~/texmf (la parte a destra dell'uguale potrebbe essere differente)
 3. Sostituire ~/texmf con ~/percorsoCartellaTexmfsuGit. Il percorso parte dalla Home.
 4. Avete finito e potete usare il pacchetto come un qualsiasi pacchetto di Latex <br />
