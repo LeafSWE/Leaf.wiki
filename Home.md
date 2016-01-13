@@ -1,1 +1,1 @@
-Welcome to the Leaf wiki!
+Questa wiki raccoglie tutte le guide per la gestione ed utilizzo degli strumenti software richiesti dal progetto.
