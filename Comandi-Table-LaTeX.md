@@ -1,5 +1,9 @@
 ##  Premessa
+La seguente wiki raccoglie tutti i comandi LaTeX per poter costruire tabelle e manipolarle.
+
+## Package
 I comandi sono contenuti nei seguenti package:
+
 **\usepackage{booktabs}** = Comandi per un corretto padding con le linee separatorie (/toprule etc.)
 
 **\usepackage{caption}**  = Comando **\caption{}** che fornisce la didascalia in ambiente **table**
