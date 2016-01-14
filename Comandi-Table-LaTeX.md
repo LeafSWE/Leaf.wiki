@@ -1,21 +1,27 @@
 ##  Premessa
 I comandi sono contenuti nei seguenti package:
-\usepackage{booktabs} % Comandi per un corretto padding con le linee separatorie (/toprule etc.)
-\usepackage{caption}  % Comando **\caption{}** che fornisce la didascalia in ambiente **table**
-\usepackage{tabularx} % Comandi per personalizzare al meglio la propria tabella tabularx
-\usepackage{longtable} % Nuovo tipo di tabella fatta per essere lunga e continuare su più pagine
+**\usepackage{booktabs}** = Comandi per un corretto padding con le linee separatorie (/toprule etc.)
+
+**\usepackage{caption}**  = Comando **\caption{}** che fornisce la didascalia in ambiente **table**
+
+**\usepackage{tabularx}** = Comandi per personalizzare al meglio la propria tabella tabularx
+
+**\usepackage{longtable}** = Nuovo tipo di tabella fatta per essere lunga e continuare su più pagine
+
 
 Di seguito comandi per allargare il padding delle tabelle (non usare)
+
 \setlength{\tabcolsep}{8pt}        % Imposta il padding orizzontale delle colonne
+
 \renewcommand{\arraystretch}{1.2}  % Imposta il padding verticale delle celle
 
 Inoltre per una più corretta visualizzazione della didascalia ridefinire il comando \caption:
 
-\captionsetup{format=hang,labelfont={sf,bf}}     % Definisce lo stile dei caratteri nella didascalia
+**\captionsetup{format=hang,labelfont={sf,bf}}**     % Definisce lo stile dei caratteri nella didascalia
 Oppure
-\captionsetup{tableposition=bottom,figureposition=bottom,font=small} 
+**\captionsetup{tableposition=bottom,figureposition=bottom,font=small}** 
 
-\captionsetup[table]{position=bottom}            % Permette di ottenere una corretta distanza tra didascalia e tabella
+**\captionsetup[table]{position=bottom}**            % Permette di ottenere una corretta distanza tra didascalia e tabella
 
 ## Istruzione Comandi
 Qui di seguito i comandi con un tentativo di descrizione approfondita.
