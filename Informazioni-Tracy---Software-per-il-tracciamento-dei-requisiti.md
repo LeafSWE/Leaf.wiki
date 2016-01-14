@@ -5,6 +5,7 @@ Tracy risiede su OpenShift al seguente link: https://tracyswe-leafgruppo.rhcloud
 Per accedere al software dei requisiti le credenziali sono le seguenti:  
 **Username**: root  
 **Password**: admin
+(Le credenziali con alta probabilità verranno cambiate in seguito)
 
 E' stato creato inoltre un account su OpenShift con le seguenti credenziali:
 (prese dal Drive)  
