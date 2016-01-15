@@ -62,28 +62,10 @@ N.B. È possibile creare le proprie colonne personalizzate di tabular affidandol
 
 Per semplici esempi di tabelle si veda https://it.sharelatex.com/learn/Tables#Creating_a_simple_table_in_LaTeX ricordandosi di usare i comandi di booktabs al posto di \hline.
 
+## Esempi Tabelle
+1. http://pastebin.com/NSGt9QUe Tabella normale centrata
 
-`\begin{table}[h]`
-		`\centering`
-		`\begin{tabular}{l * {2}{c}}`
-			`\toprule`
-			`\textbf{Ruolo} & \textbf{Ore} & \textbf{Costo (\euro{})} \\`
-			`\midrule`
-			`Responsabile &	41 &  1.230,00 \\`
-			`%\midrule`
-			`Amministratore & 24 & 480,00 \\`
-			`%\midrule`
-			`Progettista & 68 & 1.496,00 \\`
-			`%\midrule`
-			`Analista & 87 & 2.175,00 \\`
-			`%\midrule`
-			`Programmatore & 17 & 255,00 \\`
-			`%\midrule`
-			`Verificatore & 93 & 1.395,00 \\`
-			`\midrule		`
-			`\textbf{Totale} & 330 & 7.031,00 \\`
-			`\bottomrule`
-		`\end{tabular}`
-		`\caption{Ore di investimento - Costo per ruolo}`
-		`\label{tab:investimento_costo}`
-	`\end{table}`
+2. http://pastebin.com/ZMEsd2n7 Tabella manipolata in ambiente tabularx con ampiezza uguale a quella del testo.
+Richiede questo nel doc principale dopo i package
+`\newcolumntype{C}{>{\centering\arraybackslash}X}`
+`\renewcommand{\arraystretch}{1.27}`
