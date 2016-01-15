@@ -67,5 +67,7 @@ Per semplici esempi di tabelle si veda https://it.sharelatex.com/learn/Tables#Cr
 
 2. http://pastebin.com/ZMEsd2n7 Tabella manipolata in ambiente tabularx con ampiezza uguale a quella del testo.
 Richiede questo nel doc principale dopo i package
+
 `\newcolumntype{C}{>{\centering\arraybackslash}X}`
+
 `\renewcommand{\arraystretch}{1.27}`
