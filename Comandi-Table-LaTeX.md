@@ -1,5 +1,5 @@
 ##  Premessa
-La seguente wiki raccoglie tutti i comandi LaTeX per poter costruire tabelle e manipolarle.
+La seguente wiki raccoglie tutti i comandi LaTeX per poter costruire tabelle e manipolarle alla fine un esempio di tabella da usare nei documenti.
 
 ## Package
 I comandi sono contenuti nei seguenti package:
@@ -61,3 +61,30 @@ N.B. È possibile creare le proprie colonne personalizzate di tabular affidandol
 **[3ex]** = Questo comando allarga l'altezza della cella del valore impostato. Va a inserirsi al termine della riga della tabella ovvero dopo \\.
 
 Per semplici esempi di tabelle si veda https://it.sharelatex.com/learn/Tables#Creating_a_simple_table_in_LaTeX ricordandosi di usare i comandi di booktabs al posto di \hline.
+
+´´´
+\begin{table}[h]
+		\centering
+		\begin{tabular}{l * {2}{c}}
+			\toprule
+			\textbf{Ruolo} & \textbf{Ore} & \textbf{Costo (\euro{})} \\
+			\midrule
+			Responsabile &	41 &  1.230,00 \\
+			%\midrule
+			Amministratore & 24 & 480,00 \\
+			%\midrule
+			Progettista & 68 & 1.496,00 \\
+			%\midrule
+			Analista & 87 & 2.175,00 \\
+			%\midrule
+			Programmatore & 17 & 255,00 \\
+			%\midrule
+			Verificatore & 93 & 1.395,00 \\
+			\midrule		
+			\textbf{Totale} & 330 & 7.031,00 \\
+			\bottomrule
+		\end{tabular}
+		\caption{Ore di investimento - Costo per ruolo}
+		\label{tab:investimento_costo}
+	\end{table}
+´´´
