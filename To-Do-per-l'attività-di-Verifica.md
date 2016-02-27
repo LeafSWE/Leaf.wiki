@@ -2,7 +2,7 @@
 Il seguente è un elenco riassuntivo a solo scopo di ricordarsi i passi da fare nella verifica di un documento. Per approfondimento fare riferimento alle _Norme di Progetto_
 
 ## TO-DO
-1. Utilizzare strumento **diario modifiche** per vedere gli errori tipici nelle modifiche documento e controllare le sezioni da verificare
+1. Utilizzare strumento **diario modifiche** per vedere gli errori tipici nelle modifiche documento e controllare le sezioni da verificare e le issue relative alle parti da verificare con 'ToVerify'
 2. Inserire nel glossario parole fonti di ambiguità
 3. Aprire issue github 
 	*  sezione problema
