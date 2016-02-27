@@ -1,6 +1,8 @@
 ### Premessa
 Il seguente è un elenco riassuntivo a solo scopo di ricordarsi i passi da fare nella verifica di un documento. Per approfondimento fare riferimento alle _Norme di Progetto_
 
+**ATTENZIONE la seguente lista è in contrasto con quanto scritto nelle norme di progetto v1.05**
+
 ## TO-DO
 1. Utilizzare strumento **diario modifiche** per vedere gli errori tipici nelle modifiche documento e controllare le sezioni da verificare e le issue relative alle parti da verificare con 'ToVerify'
 2. Inserire nel glossario parole fonti di ambiguità
