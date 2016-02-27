@@ -8,7 +8,7 @@ Il seguente è un elenco riassuntivo a solo scopo di ricordarsi i passi da fare 
 	*  sezione problema
 	*  descrizione errori elenco checkbox
 	*  motivazione
-	*  label: REQUEST -> RdP fa QUESTION -> Assegnazione ToDo -> Lavoro WORKING -> Fatto DONE
+	*  label: REQUEST -> RdP fa QUESTION -> Assegnazione ToDo -> Lavoro WORKING -> Fatto ToVerify -> Verificatore ???
 4. Resoconto manuale (tabella) 
 	*  # periodi troppo lunghi o complessi
 	*  # parole inappropriate
