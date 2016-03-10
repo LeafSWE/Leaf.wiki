@@ -63,30 +63,42 @@ Chiamata asincrona quando il dato è disponibile, viene passato all'interfaccia 
 Classe utilizzata per impostare le interazioni con un beacon da Activity o Service. Utilizzata assieme all'interfaccia BeaconConsumer, che fornire una callback quando BeaconService è pronta per essere utilizzata.
 
 ###Campi dati
+
     protected static BeaconManager client
 niente documentazione
+
     protected RangeNotifier rangeNotifier
 niente documentazione
+
     protected RangeNotifier dataRequestNotifier
 niente documentazione
+
     protected MonitorNotifier monitorNotifier
 niente documentazione
+
     public static final long DEFAULT_FOREGROUND_SCAN_PERIOD
 La durata di default (in millisecondi) del ciclo di scan del bluetooth
+
     public static final long DEFAULT_FOREGROUND_BETWEEN_SCAN_PERIOD
 La durata di default (in ms) spesa senza scannerizzare tra ogni ciclo di scan del bluetooth
+
     DEFAULT_BACKGROUND_SCAN_PERIOD
 La durata di default del ciclo di scan del bluetooth quando nessun client di scan/monitoraggio è in primo piano
+
     DEFAULT_BACKGROUND_BETWEEN_SCAN_PERIOD
 La durata di default (in ms) spesa senza fare lo scan tra ogni ciclo di scan del bluetooth quando nessun client di monitoraggio è in primo piano
+
     public static final long DEFAULT_EXIT_PERIOD
 La durata di default del tempo di uscita dalla regione
+
 ###Metodi
 
     public boolean checkAvailability() throws BleNotAvailableException
 Controlla se BLE è supportato dal dispositivo Android e si assicura che sia attivato
+
     public void bind(BeaconConsumer consumer)
-Lega un Activity o un Service ad un BeaconService. L'Activity/Service deve implementare l'interfaccia beaconConsumer in modo che possa ricevere la callback quando il servizio è pronto per essere usato.
+Lega un Activity o un Service ad un BeaconService. L'Activity/Service deve implementare l'interfaccia beaconConsumer in modo che possa ricevere la callback quando il servizio è pronto per essere usato
+
     altri metodi
 http://altbeacon.github.io/android-beacon-library/javadoc/org/altbeacon/beacon/BeaconManager.html#client
 
