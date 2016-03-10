@@ -1,0 +1,94 @@
+#Android Beacon Library 2.7 API
+
+##AndroidModel
+
+Rappresenta uno specifico modello di dispositivo Android basato sulle informazioni di build disponibili sul dispositivo.
+
+###Costruttore
+   AndroidModel(String version, String buildNumber, String model, String manufacturer) 
+###Metodi
+   int matchScore(AndroidModel otherModel)
+Calcola un confronto qualitativo tra 2 dispositivi Android differenti per capire quanto sono simili le risposte di livello di segnale del Bluetooth
+
+##BackgroundPowerSaver
+
+Creando un'istanza di questa classe e mantenendo un riferimento nella tua Application migliora la durata della batteria del 60% rallentando lo scan quando l'app è in background
+
+##Beacon
+
+Rappresenta un singolo Beacon (inteso come hardware) rilevato da un dispositivo Android.
+
+>
+A Beacon is identified by a unique multi-part identifier, with the first of the ordered
+identifiers being more significant for the purposes of grouping beacons.
+A Beacon sends a Bluetooth Low Energy (BLE) advertisement that contains these
+three identifiers, along with the calibrated tx power (in RSSI) of the
+Beacon's Bluetooth transmitter.
+This class may only be instantiated from a BLE packet, and an RSSI measurement for
+the packet.  The class parses out the identifier, along with the calibrated
+tx power.  It then uses the measured RSSI and calibrated tx power to do a rough
+distance measurement (the mDistance field).
+
+###Classi interne
+Beacon.Builder, classe builder per oggetti di tipo Beacon
+
+###Campi dati
+    protected static BeaconDataFactory beaconDataFactory
+Utilizzato per allegare dati ad un determinato Beacon, sia localmente che nel cloud
+
+    protected static DistanceCalculator sDistanceCalculator
+Interfaccia utilizzata per calcolare una distanza approssimativa dal beacon al dispositivo
+
+##BeaconConsumer
+
+Un'interfaccia per una Activity o un Service che vuole interagire con i beacon. L'interfaccia viene utilizzata insieme a BeaconManager e fornice una callback quando BeaconService è pronto per essere utilizzato. Finché questa callback non viene effettuata, collocare e monitorare beacons non è possibile. Nell'esempio, una Activity implementa BeaconConsumer, la lega (fa il bind) al suo servizio, poi quando riceve la callback che conferma che il servizio è pronto, inizia a monitorare.
+
+##BeaconData
+
+Interfaccia, rappresenta dati lato server associati ad un beacon. Richiedere la registrazione di un servizio web per raggiungere i dati.
+
+##BeaconDataNotifier
+Interfaccia, notifica quando un dato lato server di un beacon è disponibile presso un servizio web.
+
+##BeaconDataFactory
+
+Interfaccia, può essere configurata per l'archivio dati (^) pubblico del beacon, o privato. In quello pubblico, puoi leggere qualsiasi valore ma scrivere solo i valori dei beacons che hai creato.
+
+###Metodi
+    void requestBeaconData(Beacon beacon, BeaconDataNotifier notifier)
+Chiamata asincrona quando il dato è disponibile, viene passato all'interfaccia BeaconDataNotifier.
+
+##BeaconManager
+
+Classe utilizzata per impostare le interazioni con un beacon da Activity o Service. Utilizzata assieme all'interfaccia BeaconConsumer, che fornire una callback quando BeaconService è pronta per essere utilizzata.
+
+###Campi dati
+    protected static BeaconManager client
+niente documentazione
+    protected RangeNotifier rangeNotifier
+niente documentazione
+    protected RangeNotifier dataRequestNotifier
+niente documentazione
+    protected MonitorNotifier monitorNotifier
+niente documentazione
+    public static final long DEFAULT_FOREGROUND_SCAN_PERIOD
+La durata di default (in millisecondi) del ciclo di scan del bluetooth
+    public static final long DEFAULT_FOREGROUND_BETWEEN_SCAN_PERIOD
+La durata di default (in ms) spesa senza scannerizzare tra ogni ciclo di scan del bluetooth
+    DEFAULT_BACKGROUND_SCAN_PERIOD
+La durata di default del ciclo di scan del bluetooth quando nessun client di scan/monitoraggio è in primo piano
+    DEFAULT_BACKGROUND_BETWEEN_SCAN_PERIOD
+La durata di default (in ms) spesa senza fare lo scan tra ogni ciclo di scan del bluetooth quando nessun client di monitoraggio è in primo piano
+    public static final long DEFAULT_EXIT_PERIOD
+La durata di default del tempo di uscita dalla regione
+###Metodi
+
+    public boolean checkAvailability() throws BleNotAvailableException
+Controlla se BLE è supportato dal dispositivo Android e si assicura che sia attivato
+    public void bind(BeaconConsumer consumer)
+Lega un Activity o un Service ad un BeaconService. L'Activity/Service deve implementare l'interfaccia beaconConsumer in modo che possa ricevere la callback quando il servizio è pronto per essere usato.
+    altri metodi
+http://altbeacon.github.io/android-beacon-library/javadoc/org/altbeacon/beacon/BeaconManager.html#client
+
+
+
