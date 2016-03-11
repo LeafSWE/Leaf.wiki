@@ -124,4 +124,39 @@ no documentazione
     public void startRangingBeaconsInRegion(Region region, Callback callback)
 no documentazione
 
+##BeaconSimlulator
 
+Interfaccia, no documentazione.
+
+###Metodi
+
+    List<Beacon> getBeacons()
+
+No documentazione
+
+##BeaconTrasmitter
+
+Fornisce un meccanismo per trasmettere come se fosse un Beacon (richiede Android 5.0)
+
+##BleAdvertisement
+
+Fa il parsing di un array di byte rappresentanti un messaggio pubblicitario BLE, trasformandolo in un numero di "Paylod Data Units" (PDUs)
+
+##BluetoothCrashResolver
+
+Classe utilizzata per ovviare al bug 67272 di Android. Questo bug causa il crash del BluetoothService quando faccio lo scan dei dispositivo BLE e incontro un gran numero di dispositivi.
+
+##Callback
+
+No documentazione
+
+##Costruttore
+
+    Callback(String intentPackageName) 
+
+###Metodi
+
+    public boolean call(Context context, String dataName, Parcelable data)
+Prova a fare la callback, prima attraverso il messaggero, poi attraverso intent.
+
+    public setIntent(Intent intent)
