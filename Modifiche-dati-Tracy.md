@@ -1,7 +1,7 @@
-### Premessa
+**Premessa**
 Nella seguente pagina sono presentate le procedura da utilizzare per effettuare cambiamenti sui dati nel database di Tracy e mantenere la consistenza con il repository Leaf e i documenti contenuti.
 
-## Lista Documenti (disponibili)
+### Lista Documenti (disponibili)
 - [AnalisiDeiRequisiti.tex](https://github.com/mzanella/Leaf/wiki/Modifiche-dati-Tracy#analisi-dei-requisiti)
 
 
