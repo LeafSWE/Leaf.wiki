@@ -1,4 +1,5 @@
 Quando si aggiunge una voce a Glossario.xml eseguire la seguente procedura:
+
 1. eseguire lo script glossario.pl attraverso shell e comando 'perl glossario.pl', questo genererà in automatico il codice latex necessario;
 2. sempre da shell eseguire il comando 'pdflatex Glossario.tex', verrà prodotto un pdf vuoto;
 3. sempre da shell dare il comando 'makeglossaries Glossario.tex', questo genererà dei file temporanei utili per il glossario;
