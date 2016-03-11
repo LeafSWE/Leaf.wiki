@@ -160,3 +160,84 @@ No documentazione
 Prova a fare la callback, prima attraverso il messaggero, poi attraverso intent.
 
     public setIntent(Intent intent)
+
+##CurveFittedDistanceCalculator
+
+Classe che stima la distanza tra il dispositivo e il beacon utilizzando una curva best-fit con coefficienti configurabili. I coefficienti devono essere forniti dal chiamante e sono specifici al dispositivo utilizzato.
+
+###Costruttore
+
+    CurveFittedDistanceCalculator(double coefficient1, double coefficient2, double coefficient3)
+
+###Metodi
+
+    public double calculateDistance(int txPower, double rssi)
+
+Calcola una stima di distanza in metri dal beacon basata sul RSSI di riferimento ad un metro e il RSSI rilevato.
+
+##CycledLEScanCallback
+
+No documentazione
+
+##CycledLeScanner
+
+No documentazione, guardando i metodi sembra la classe che si occupa di effettuare lo scan.
+
+###Costruttore
+
+    protected CycledLeScanner(Context context, long scanPeriod, long betweenScanPeriod, boolean backgroundFlag, CycledLeScanCallback cycledLeScanCallback, BluetoothCrashResolver crashResolver) 
+
+###Metodi
+
+    static CycledLeScanner createScanner(Context context, long scanPeriod, long betweenScanPeriod, boolean backgroundFlag, CycledLeScanCallback cycledLeScanCallback, BluetoothCrashResolver crashResolver)
+
+No documentazione
+
+    public void setScanPeriods(long scanPeriod, long betweenScanPeriod, boolean backgroundFlag)
+
+Dice al cycler il rate di scan e se sta operando in modalità background. Il flag di modalità background viene usato nell'implementazione dello scan di Android 5.0 per fare lo switch tra le modalità LOW_POWER_MODE e LOW_LATENCY_MODE.
+
+    protected abstract void stopScan()
+
+No documentazione
+
+    protected void scanLeDevice(Boolean enable)
+
+No documentazione
+
+    protected BluetoothAdapter getBluetoothAdapter()
+
+No documentazione. Un BluetoothAdapter rappresenta l'adapter del dispositivo bluetooth locale. Permette di eseguire attività fondamentali del bluetooth, come istanziare la scoperta/ricerca di dispositivi bluetooth, interrogare una lista di dispositivi collegati (a coppie), instanziare un BluetoothDevice (rappresenta un dispositivo bluetooth remoto) conoscendone l'indirizzo MAC, creare un BluetoothServerSocket per ascoltare le richieste di connesioni di altri dispositivi e cercare per altri dispositivi BLE (funziona come Socket e ServerSocket di TCP/IP in Java).
+
+##CycledLeScannerForLollipop
+
+No documentazione, estende CycledLeScanner
+
+##DetectionTracker
+
+No documentazione.
+
+###Metodi
+
+    public static DetectionTracker getInstance()
+
+No documentazione
+
+     public long getLastDetectionTime()
+
+No documentazione
+
+    public void recordDetection()
+
+No documentazione
+
+##GattBeaconTracker
+
+Tiene traccia dei beacon che sono stati visti e se sono dei beacon GATT (General ATTribute) fa li fonde (merge) assieme.
+
+###Metodi
+
+    public Beacon track(Beacon beacon)
+
+Tiene traccia del beacon
+
