@@ -102,5 +102,26 @@ Lega un Activity o un Service ad un BeaconService. L'Activity/Service deve imple
     altri metodi
 http://altbeacon.github.io/android-beacon-library/javadoc/org/altbeacon/beacon/BeaconManager.html#client
 
+##BeaconParser
+
+Un BeaconParser può essere utilizzato per dire alla libreria come decifrare i campi di un annuncio pubblicitario (advertisement?) BLE, specificando che offset di byte coincide con quali campi.
+
+##BeaconService
+
+Nessuna documentazione, estende la classe Service (componente di un'applicazione che rappresenta sia il desiderio di un'applicazione di eseguire una operazione a lungo tempo di esecuzione mentre non si interagisce con l'utente o non si forniscono funzionalità da usare per altre applicazioni. Ogni service deve avere un corrispondente dichiarazione di <service> nel suo pacchetto AndroidManifest.xml).
+
+###Metodi
+
+    public IBinder onBind(Intent intent)
+Quando si lega ad un servizio, ritorna un'interfaccia al nostro messaggero per inviare messaggi al service.
+
+    public void onCreate()
+no documentazione
+
+    public void onDestroy()
+no documentazione
+
+    public void startRangingBeaconsInRegion(Region region, Callback callback)
+no documentazione
 
 
