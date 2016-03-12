@@ -5,10 +5,12 @@
 Rappresenta uno specifico modello di dispositivo Android basato sulle informazioni di build disponibili sul dispositivo.
 
 ###Costruttore
-   AndroidModel(String version, String buildNumber, String model, String manufacturer) 
+
+    AndroidModel(String version, String buildNumber, String model, String manufacturer)
+
 ###Metodi
 
-   int matchScore(AndroidModel otherModel)
+    int matchScore(AndroidModel otherModel)
 
 Calcola un confronto qualitativo tra 2 dispositivi Android differenti per capire quanto sono simili le risposte di livello di segnale del Bluetooth
 
