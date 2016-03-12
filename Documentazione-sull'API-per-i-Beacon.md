@@ -265,7 +265,7 @@ Interfaccia, utile per registrare messaggi nella android-beacon-library. Per imp
 
     void v(String tag, String message, Object... args)
 
-Manda un messaggio di log verboso.
+Manda un messaggio di log verboso
 
 **Parametri**
 
