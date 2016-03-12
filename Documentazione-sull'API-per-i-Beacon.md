@@ -52,7 +52,7 @@ Interfaccia, notifica quando un dato lato server di un beacon è disponibile pre
 
 ##BeaconDataFactory
 
-Interfaccia, può essere configurata per l'archivio dati (^) pubblico del beacon, o privato. In quello pubblico, puoi leggere qualsiasi valore ma scrivere solo i valori dei beacons che hai creato.
+Interfaccia, può essere configurata per l'archivio dati (?) pubblico del beacon, o privato. In quello pubblico, puoi leggere qualsiasi valore ma scrivere solo i valori dei beacons che hai creato.
 
 ###Metodi
     void requestBeaconData(Beacon beacon, BeaconDataNotifier notifier)
