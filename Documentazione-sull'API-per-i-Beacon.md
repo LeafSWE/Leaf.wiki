@@ -267,7 +267,7 @@ Interfaccia, utile per registrare messaggi nella android-beacon-library. Per imp
 
 Manda un messaggio di log verboso.
 
-****Parametri
+**Parametri**
 
 - tag: utilizzato per identificare la fonte di un messaggio di log. Di solito identifica la classe o l'activity da cui viene la chiamata di log;
 - message: il messaggio che deve essere loggato;
@@ -275,7 +275,7 @@ Manda un messaggio di log verboso.
 
     void v(Throwable t, String tag, String message, Object... args)
 
-****Parametri
+**Parametri**
 
 - t: eccezione che deve essere registrata nel log.
 
@@ -421,7 +421,7 @@ Interfaccia implementata dalle classi che ricevono notifiche di range del beacon
 
     void didRangeBeaconsInRegion(Collection<Beacon> beacons, Region region)
 
-****Campi dati
+**Parametri**
 
 - beacons: una collezione dei beacon che sono stati visti nell'ultimo secondo;
 - region: l'oggetto Region che definisce i criteri per il beacon nel range.
