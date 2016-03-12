@@ -7,7 +7,9 @@ Rappresenta uno specifico modello di dispositivo Android basato sulle informazio
 ###Costruttore
    AndroidModel(String version, String buildNumber, String model, String manufacturer) 
 ###Metodi
+
    int matchScore(AndroidModel otherModel)
+
 Calcola un confronto qualitativo tra 2 dispositivi Android differenti per capire quanto sono simili le risposte di livello di segnale del Bluetooth
 
 ##BackgroundPowerSaver
