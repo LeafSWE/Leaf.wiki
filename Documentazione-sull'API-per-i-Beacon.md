@@ -276,7 +276,7 @@ Manda un messaggio di log verboso
 - args: argomenti per la formattazione delle stringhe.
 
 
-    void v(Throwable t, String tag, String message, Object... args)
+      void v(Throwable t, String tag, String message, Object... args)
 
 **Parametri**
 
