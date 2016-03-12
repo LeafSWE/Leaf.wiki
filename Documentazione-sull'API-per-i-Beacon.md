@@ -270,8 +270,11 @@ Manda un messaggio di log verboso
 **Parametri**
 
 - tag: utilizzato per identificare la fonte di un messaggio di log. Di solito identifica la classe o l'activity da cui viene la chiamata di log;
+
 - message: il messaggio che deve essere loggato;
+
 - args: argomenti per la formattazione delle stringhe.
+
 
     void v(Throwable t, String tag, String message, Object... args)
 
