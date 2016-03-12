@@ -22,25 +22,19 @@ Creando un'istanza di questa classe e mantenendo un riferimento nella tua Applic
 
 Rappresenta un singolo Beacon (inteso come hardware) rilevato da un dispositivo Android.
 
->
-A Beacon is identified by a unique multi-part identifier, with the first of the ordered
-identifiers being more significant for the purposes of grouping beacons.
-A Beacon sends a Bluetooth Low Energy (BLE) advertisement that contains these
-three identifiers, along with the calibrated tx power (in RSSI) of the
-Beacon's Bluetooth transmitter.
-This class may only be instantiated from a BLE packet, and an RSSI measurement for
-the packet.  The class parses out the identifier, along with the calibrated
-tx power.  It then uses the measured RSSI and calibrated tx power to do a rough
-distance measurement (the mDistance field).
+> A Beacon is identified by a unique multi-part identifier, with the first of the ordered identifiers being more significant for the purposes of grouping beacons. A Beacon sends a Bluetooth Low Energy (BLE) advertisement that contains these three identifiers, along with the calibrated tx power (in RSSI) of the Beacon's Bluetooth transmitter. This class may only be instantiated from a BLE packet, and an RSSI measurement for the packet.  The class parses out the identifier, along with the calibrated tx power.  It then uses the measured RSSI and calibrated tx power to do a rough distance measurement (the mDistance field).
 
 ###Classi interne
 Beacon.Builder, classe builder per oggetti di tipo Beacon
 
 ###Campi dati
+
     protected static BeaconDataFactory beaconDataFactory
+
 Utilizzato per allegare dati ad un determinato Beacon, sia localmente che nel cloud
 
     protected static DistanceCalculator sDistanceCalculator
+
 Interfaccia utilizzata per calcolare una distanza approssimativa dal beacon al dispositivo
 
 ##BeaconConsumer
@@ -525,6 +519,7 @@ Controlla se un oggetto Beacon è incluso nei criteri di match della attuale Reg
 ##RegionBootstrap
 
 Permette all'utente di impostare un lancio in background di una app quando un utente entra in una Region. Creando e mantenendo un riferimento a questa classe si causerà uno scan in background dei beacon all'avvio del dispositivo android.
+
 >If a matching beacon is detected, the BootstrapNotifier didEnterRegion method will be called, allowing the application to launch an Activity, send a local notification, or perform any other action desired. Using this class as described above will also cause beacon scanning to start back up after power is connected or disconnected from a device if the user has force terminated the app. IMPORTANT NOTE: The RegionBootstrap class registers an internal MonitorNotifier with the BeaconManager. If you use the RegionBootstrap, your application must not manually register a second MonitorNotifier, otherwise it will unregister the one configured by the RegionBootstrap, effectively disabling it. When using the RegionBootstrap, any custom monitoring code must therefore be placed in the callback methods in the BootstrapNotifier implementation passed to the RegionBootstrap.
 
 ###Costruttore
