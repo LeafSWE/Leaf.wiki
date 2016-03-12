@@ -431,12 +431,19 @@ No documentazione
 
     public Callback getCallback()
 
+No documentazione
+
     public boolean markInside()
+
+No documentazione
 
     public boolean isNewlyOutside()
 
+No documentazione
+
     public boolean isInside()
 
+No documentazione
 ##NonBeaconLeScanCallback
 
 Interfaccia, permette un'implementazione per rilevare dispositivi BLE che non siano beacon
