@@ -47,6 +47,40 @@ Interfaccia utilizzata per calcolare una distanza approssimativa dal beacon al d
 
 Un'interfaccia per una Activity o un Service che vuole interagire con i beacon. L'interfaccia viene utilizzata insieme a BeaconManager e fornice una callback quando BeaconService è pronto per essere utilizzato. Finché questa callback non viene effettuata, collocare e monitorare beacons non è possibile. Nell'esempio, una Activity implementa BeaconConsumer, la lega (fa il bind) al suo servizio, poi quando riceve la callback che conferma che il servizio è pronto, inizia a monitorare.
 
+    public class RangingActivity extends Activity implements BeaconConsumer {
+      protected static final String TAG = "RangingActivity";
+      private BeaconManager beaconManager = BeaconManager.getInstanceForApplication(this);
+      @Override
+      protected void onCreate(Bundle savedInstanceState) {
+          super.onCreate(savedInstanceState);
+          setContentView(R.layout.activity_ranging);
+          beaconManager.bind(this);
+      }
+
+      @Override
+      protected void onDestroy() {
+          super.onDestroy();
+          beaconManager.unbind(this);
+      }
+
+      @Override
+      public void onBeaconServiceConnect() {
+          beaconManager.setRangeNotifier(new RangeNotifier() {
+            @Override
+            public void didRangeBeaconsInRegion(Collection beacons, Region region) {
+                 if (beacons.size() > 0) {
+                      Log.i(TAG, "The first beacon I see is about "+beacons.iterator().next().getDistance()+" meters away.");
+                 }
+            }
+          });
+
+          try {
+              beaconManager.startRangingBeaconsInRegion(new Region("myRangingUniqueId", null, null, null));
+          } catch (RemoteException e) {
+              e.printStackTrace();
+          }
+      }
+  }
 ##BeaconData
 
 Interfaccia, rappresenta dati lato server associati ad un beacon. Richiedere la registrazione di un servizio web per raggiungere i dati.
