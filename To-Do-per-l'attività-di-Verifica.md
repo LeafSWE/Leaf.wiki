@@ -1,8 +1,6 @@
 ### Premessa
 Il seguente è un elenco riassuntivo a solo scopo di ricordarsi i passi da fare nella verifica di un documento. Per approfondimento fare riferimento alle _Norme di Progetto_
 
-**ATTENZIONE la seguente lista è in contrasto con quanto scritto nelle norme di progetto v1.05**
-
 ## TO-DO
 1. Utilizzare strumento **diario modifiche** per vedere gli errori tipici nelle modifiche documento e controllare le sezioni da verificare e le issue relative alle parti da verificare con 'ToVerify'
 2. Inserire nel glossario parole fonti di ambiguità
@@ -22,3 +20,8 @@ Il seguente è un elenco riassuntivo a solo scopo di ricordarsi i passi da fare 
 	*  # errori ortografici
 	*  # utilizzo errato LaTeX
 	*  indici Gulpease
+6. Diario delle modifiche
+	* eseguire lo script _manualDiaryGenerator.sh_ da terminale (o git bash per W10 dopo averlo modificato opportunamente, vedi wiki page apposita);
+	* seguire il procedimento guidato esplicitando iniziale nome e cognome, sigla documento di interesse, messaggio (Verifica sezione ...) e ruolo 'ver';
+	* lo script registrerà la verifica effettuata e compilerà il documento in automatico;
+	* **NB** attualmente lo script incrementa di versione anche se si verifica.
