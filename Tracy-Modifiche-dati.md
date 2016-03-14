@@ -21,7 +21,7 @@ Il documento/file **AnalisiDeiRequisiti.tex** deve essere aggiornato ad ogni mod
 ## Caso 2: Requisiti
 È richiesta la modifica del file **Requisiti.tex**; procedura:
 - prelevare latex https://tracyswe-leafgruppo.rhcloud.com/tracy/latex/RequirementSource?type=latex&raw=1 copiarlo e incollarlo;
-- prelevare latex https://tracyswe-leafgruppo.rhcloud.com/tracy/latex/SourceRequirement?type=latex&raw=1 copiarlo e incollarlo, sistemare l'impaginazione della tabella appena inserita;
+- prelevare latex https://tracyswe-leafgruppo.rhcloud.com/tracy/latex/SourceRequirement?type=latex&raw=1 copiarlo e incollarlo, **sistemare l'impaginazione** della tabella appena inserita;
 - prelevare latex https://tracyswe-leafgruppo.rhcloud.com/tracy/latex/RequirementSummary?type=latex&raw=1 copiarlo e incollarlo;
 - Fare attenzione a mantenere i comandi \subsection e \newpage etc.
 
