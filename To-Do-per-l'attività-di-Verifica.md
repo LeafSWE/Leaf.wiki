@@ -24,4 +24,4 @@ Il seguente è un elenco riassuntivo a solo scopo di ricordarsi i passi da fare 
 	* eseguire lo script _manualDiaryGenerator.sh_ da terminale (o git bash per W10 dopo averlo modificato opportunamente, vedi wiki page apposita);
 	* seguire il procedimento guidato esplicitando iniziale nome e cognome, sigla documento di interesse, messaggio (Verifica sezione ...) e ruolo 'ver';
 	* lo script registrerà la verifica effettuata e compilerà il documento in automatico;
-	* **NB** attualmente lo script incrementa di versione anche se si verifica.
+	* **NB** lo script incrementa di versione (va bene).
