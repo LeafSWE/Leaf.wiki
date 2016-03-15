@@ -6,3 +6,5 @@ Quando si aggiunge una voce a Glossario.xml eseguire la seguente procedura:
 4. sempre da shel ridare il comando 'pdflatex Glossario.tex', ora il pdf in output contiene il glossario;
 
 Su **Ubuntu** è possibile utilizzare AutomaticGlossaryGenerator.sh, bash script che automaticamente fa tutto ciò che è descritto sopra in più eliminando i file non necessari creati nella compilazione.
+
+**NEW** su **Windows è possibile utilizzare AutomaticGlossaryGenerator.bat
