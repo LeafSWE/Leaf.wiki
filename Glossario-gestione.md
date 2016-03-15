@@ -7,4 +7,4 @@ Quando si aggiunge una voce a Glossario.xml eseguire la seguente procedura:
 
 Su **Ubuntu** è possibile utilizzare AutomaticGlossaryGenerator.sh, bash script che automaticamente fa tutto ciò che è descritto sopra in più eliminando i file non necessari creati nella compilazione.
 
-**NEW** su **Windows è possibile utilizzare AutomaticGlossaryGenerator.bat
+**NEW** su **Windows** è possibile utilizzare AutomaticGlossaryGenerator.bat
