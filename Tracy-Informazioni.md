@@ -13,7 +13,7 @@ E' stato creato inoltre un account su OpenShift con le seguenti credenziali:
 **Password**: EduardBicego69*  
 
 Lo spazio include i seguenti servizi **PHP**, **MySql** e **phpmyadmin**.  
-Le credenziali per accedere a **MySql** e **phpmyadmin** sono le seguenti:
+Le credenziali per accedere a **MySql** e **phpmyadmin** sono le seguenti:  
 **User:** adminZPINMTi  
 **Password:** bFQkN84Gal_S
 
