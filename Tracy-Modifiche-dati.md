@@ -25,5 +25,9 @@ Il documento/file **AnalisiDeiRequisiti.tex** deve essere aggiornato ad ogni mod
 - prelevare latex https://tracyswe-leafgruppo.rhcloud.com/tracy/latex/RequirementSummary?type=latex&raw=1 copiarlo e incollarlo;
 - Fare attenzione a mantenere i comandi \subsection e \newpage etc.
 
+## Caso 3. Tracciamento Requisiti - Test di sistema - Test di accettazione
+È richiesta la modifica del file **TracciamentoTest.tex**; procedura:
+- prelevare latex https://tracyswe-leafgruppo.rhcloud.com/tracy/latex/rsysva?type=latex&raw=1 copiarlo e incollarlo facendo attenzione a mantenere la descrizione iniziale prima della tabella.
+
 
 
