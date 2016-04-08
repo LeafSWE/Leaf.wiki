@@ -12,6 +12,7 @@ Il documento/file **AnalisiDeiRequisiti.tex** deve essere aggiornato ad ogni mod
 
 1. Casi d'uso;
 2. Requisiti;
+3. Tracciamento test;
 
 ## Caso 1: Casi d'uso
 È richiesta la modifica del file **CasiDUso.tex**; procedura:
