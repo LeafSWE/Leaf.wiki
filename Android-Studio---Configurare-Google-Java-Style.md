@@ -6,7 +6,7 @@ Scaricare il seguente zip che contiene tutte i file di configurazione dello stil
 In `C:\Users\NOMEUTENTE\.AndroidStudio1.5` (windows 10) creare la cartella `codestyles` e inserire il file `intellij-java-google-style.xml` nel zip estratto precedentemente.
 
 ## Passo 3
-In Android Studio nel menu -> file -> settings...
+In Android Studio nel `menu` -> `file` -> `settings...`
 
 Selezionare `Editor` -> `Code style` -> `Java`
 
