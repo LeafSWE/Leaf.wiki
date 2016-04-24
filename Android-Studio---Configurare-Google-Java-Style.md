@@ -3,7 +3,7 @@ Scaricare il seguente zip che contiene tutte i file di configurazione dello stil
 [https://github.com/google/styleguide/archive/gh-pages.zip](https://github.com/google/styleguide/archive/gh-pages.zip)
 
 ## Passo 2
-In `C:\Users\NOMEUTENTE\.AndroidStudio1.5` (windows 10) creare la cartella `codestyles` e inserire il file `intellij-java-google-style.xml` nel zip estratto precedentemente.
+In `C:\Users\NOMEUTENTE\.AndroidStudio1.5\config\` (windows 10) creare la cartella `codestyles` e inserire il file `intellij-java-google-style.xml` nel zip estratto precedentemente.
 
 ## Passo 3
 In Android Studio nel `menu` -> `file` -> `settings...`
