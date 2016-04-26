@@ -3,8 +3,11 @@
 ## Procedura
 * Host name del server:
 	`ubuntu@52.49.217.118` - dove:
-		* 'ubuntu' è l'user.
-		* il numero è l'indirizzo IP del server.
+
+		'ubuntu' è l'user.
+
+		il numero è l'indirizzo IP del server.
+
 * Porta: solitamente usare la 22. (Miriade ci ha aperto le porte dalla 22 alla 80)
 * Andare su `Data` e impostare auto-login `username = root`
 * In `SSH` cliccare `Auth` copiare il path della `key.ppk` nell'area di testo segnalata `Private key...`
