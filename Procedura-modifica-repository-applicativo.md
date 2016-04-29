@@ -10,5 +10,5 @@ Una volta che si è posizionati nel repository nel branch `development`:
 
 1. Usare il comando `git checkout type/nome_feature development`, sostituendo con `type` la tipologia di branch e con `nome_feature` il nome della caratteristica da aggiungere che diventerà il nome del nuovo branch;
 2. Eseguire le modifiche necessarie nel branch appena creato per l'aggiunta della nuova caratteristica usando i comandi classici;
-3. 
+3. Una volta che la modifica è stata completata e testata aprire la pagina github del repository ed eseguire una pull request specificando il branch `nome_feature` come _base_ e il branch `development` come _compare_. Infine selezionare il pulsante `Create pull request`;
 4. 
